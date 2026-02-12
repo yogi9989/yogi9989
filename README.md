@@ -1,16 +1,19 @@
-## Hi there 👋
+# B Y Raja Lakshmi Narayana Murthy
 
-<!--
-**yogi9989/yogi9989** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Scientist
 
-Here are some ideas to get you started:
+## About Me
+Electronics and Communication Engineering graduate with strong foundation in Python, SQL, and Machine Learning. Interested in data analysis, predictive modeling, and problem-solving using data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- SQL
+- Power BI
+
+## Projects
+- House Price Prediction
+- Retail Sales Data Analysis
+- Smart Queue Monitoring System
